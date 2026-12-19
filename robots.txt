@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khuslenbatmunkh1020-alt.github.io/mongol-tuuh/sitemap.xml

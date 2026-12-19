@@ -1,2 +1,11 @@
-# mongol-tuuh
-mongol tuuhiin website
+# Mongol Tuuh
+
+Монголын түүхэн замнал, түүхэн хүмүүс, соёлын тухай статик сайт.
+
+## Ажиллуулах
+
+```bash
+python3 -m http.server 4173
+```
+
+Дараа нь `http://localhost:4173/` хаягаар нээнэ.
