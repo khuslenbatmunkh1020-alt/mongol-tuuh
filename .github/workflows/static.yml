@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="mn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17382c" />
+    <meta name="description" content="Монголын түүх, Хүннү гүрэн, Их Монгол Улс, Богд хаант Монгол болон алдартнуудын намтрын танилцуулга." />
+    <meta name="keywords" content="Монголын түүх, Чингис хаан, Хүннү гүрэн, Их Монгол Улс, Монголын хаад, Хубилай хаан" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="mn_MN" />
+    <meta property="og:title" content="Монголын түүх | Түүхэн замнал ба алдартнууд" />
+    <meta property="og:description" content="Хүннү гүрнээс орчин үеийн Монгол улсад хүрсэн түүхэн замналын цогц танилцуулга." />
+    <meta property="og:url" content="https://khuslenbatmunkh1020-alt.github.io/mongol-tuuh/" />
+    <meta property="og:image" content="https://khuslenbatmunkh1020-alt.github.io/mongol-tuuh/assets/mongolia-ger.jpg" />
+    <link rel="canonical" href="https://khuslenbatmunkh1020-alt.github.io/mongol-tuuh/" />
+    <title>Монголын түүх | Хүннү гүрэн, Их Монгол Улс, Богд хаант Монгол</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Үндсэн агуулга руу шилжих</a>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Нүүр хуудас">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>Монголын түүх</span>
+      </a>
+      <nav class="nav" aria-label="Үндсэн цэс">
+        <a class="active" href="#timeline">Түүхэн замнал</a>
+        <a href="#eras">Үеүүд</a>
+        <a href="#figures">Түүхэн хүмүүс</a>
+        <a href="#culture">Соёл</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Цэс" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">Түүхийн нэхэх зам</p>
+          <h1 id="hero-title">Монголын<br /><em>түүхэн дурсгал</em></h1>
+          <p class="intro">Эртний нэгдэлээс орчин үеийн Монгол улстай хүртэлх өвөрмөц замналын сонирхолтой аялал.</p>
+          <a class="primary-button" href="#timeline">Аяллаа эхлүүлэх <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-art">
+          <img src="assets/mongolia-ger.jpg" alt="Монголын нүүдэлчдийн гэрийн бүслэлт" />
+          <span class="photo-label">Монголын уулархаг зүүн нутаг</span>
+        </div>
+        <div class="hero-counter"><strong>2200+</strong><span>жилийн<br />түүхэн замнал</span></div>
+      </section>
+
+      <section class="timeline-section" id="timeline" aria-labelledby="timeline-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">Үе үеийн түүх</p>
+            <h2 id="timeline-title">Түүхэн замнал</h2>
+          </div>
+          <div class="timeline-controls" aria-label="Түүхэн замналын удирдлага">
+            <button class="timeline-arrow" id="prevEra" type="button" aria-label="Өмнөх үе">←</button>
+            <button class="timeline-arrow" id="nextEra" type="button" aria-label="Дараагийн үе">→</button>
+          </div>
+        </div>
+
+        <div class="timeline" id="eras">
+          <article class="era-card featured" data-era="0">
+            <span class="era-number">01</span>
+            <div class="era-image image-one"></div>
+            <p class="era-date">МЭӨ 209–МЭ 1206</p>
+            <h3>Эртний хаант улсууд</h3>
+            <p>Хүннү гүрэн нэгдэлдсэн нүүдэлчдийн анхны эрхэм улсыг байгуулжээ.</p>
+            <button type="button" class="card-link">Унших <span aria-hidden="true">↗</span></button>
+          </article>
+
+          <article class="era-card" data-era="1">
+            <span class="era-number">02</span>
+            <div class="era-image image-two"></div>
+            <p class="era-date">1206–1368</p>
+            <h3>Их Монгол Улс</h3>
+            <p>Чингис хаан Монголын нэгдсэн улсыг байгуулж дэлхийн түүхэнд өргөгдсөн.</p>
+            <button type="button" class="card-link">Унших <span aria-hidden="true">↗</span></button>
+          </article>
+
+          <article class="era-card" data-era="2">
+            <span class="era-number">03</span>
+            <div class="era-image image-three"></div>
+            <p class="era-date">1368–1635</p>
+            <h3>Хойт үеийн Монгол</h3>
+            <p>Дотоодын хуваагдал, Буддын шашны тархалт зэрэг хүчин зүйлс зонхилно.</p>
+            <button type="button" class="card-link">Унших <span aria-hidden="true">↗</span></button>
+          </article>
+
+          <article class="era-card" data-era="3">
+            <span class="era-number">04</span>
+            <div class="era-image image-four"></div>
+            <p class="era-date">1635–1911</p>
+            <h3>Манжийн засаглал</h3>
+            <p>Манж Чин гүрний эрхшээлд хуучин Монголын нийгэмд шинэ өөрчлөлт гарсан.</p>
+            <button type="button" class="card-link">Унших <span aria-hidden="true">↗</span></button>
+          </article>
+
+          <article class="era-card" data-era="4">
+            <span class="era-number">05</span>
+            <div class="era-image image-five"></div>
+            <p class="era-date">1911–1924</p>
+            <h3>Богд хаант Монгол</h3>
+            <p>1911 онд Монгол улс тусгаар тогтнолоо зарлаж, Богд хаант улс байгуулагдсан.</p>
+            <button type="button" class="card-link">Унших <span aria-hidden="true">↗</span></button>
+          </article>
+
+          <article class="era-card" data-era="5">
+            <span class="era-number">06</span>
+            <div class="era-image image-six"></div>
+            <p class="era-date">1921–Өнөө цаг</p>
+            <h3>Орчин үеийн Монгол</h3>
+            <p>1921 оны хувьсгал, БНМАУ-ын үе, 1990 оны ардчилсан шинэчлэл үргэлжилнэ.</p>
+            <button type="button" class="card-link">Унших <span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="figures-section" id="figures" aria-labelledby="figures-title">
+        <div class="figure-copy">
+          <p class="eyebrow">Түүхэн гол дүрүүд</p>
+          <h2 id="figures-title">Мөнх хүндэтгэл</h2>
+          <p>Монголын ирээдүйг тодорхойлсон удирдагч, эрдэмтэн ба уран бүтээлчид.</p>
+        </div>
+        <div class="figure-grid">
+          <button class="figure-card" type="button" data-person="0">
+            <span class="portrait"><img src="assets/genghis-khan.jpg" alt="Чингис хаан" /></span>
+            <span><strong>Чингис хаан</strong><small>Их хаан · 1162–1227</small></span>
+          </button>
+          <button class="figure-card" type="button" data-person="1">
+            <span class="portrait"><img src="assets/ogedei-khan.jpg" alt="Өгэдэй хаан" /></span>
+            <span><strong>Өгэдэй хаан</strong><small>Их хаан · 1186–1241</small></span>
+          </button>
+          <button class="figure-card" type="button" data-person="2">
+            <span class="portrait"><img src="assets/kublai-khan.jpg" alt="Хубилай хаан" /></span>
+            <span><strong>Хубилай хаан</strong><small>Юань улсын анхны эзэн хаан · 1215–1294</small></span>
+          </button>
+          <button class="figure-card" type="button" data-person="3">
+            <span class="portrait"><img src="assets/bogd-palace.jpg" alt="Богд хааны ордон" /></span>
+            <span><strong>VIII Богд Жавзандамба</strong><small>Богд хаант Монгол · 1869–1924</small></span>
+          </button>
+          <button class="figure-card" type="button" data-person="4">
+            <span class="portrait"><img src="assets/sukhbaatar.jpg" alt="Дамдин Сүхбаатар" /></span>
+            <span><strong>Дамдин Сүхбаатар</strong><small>Тусгаар тогтнолын баатар · 1893–1923</small></span>
+          </button>
+          <button class="figure-card" type="button" data-person="5">
+            <span class="portrait"><img src="assets/choibalsan-statue.jpg" alt="Хорлоогийн Чойбалсангийн хөшөө" /></span>
+            <span><strong>Хорлоогийн Чойбалсан</strong><small>БНМАУ-ын удирдагч · 1895–1952</small></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="culture-section" id="culture" aria-labelledby="culture-title">
+        <div>
+          <p class="eyebrow dark">Өв соёл</p>
+          <h2 id="culture-title">Үндэсний өвийн хүч</h2>
+        </div>
+        <p>Монгол бичиг, уртын дуу, морин хуур, үндэсний бөх, шагайн харваа, наадам, гэр ба нүүдлийн амьдрал нь Монголын өвөрмөц соёлын гол үндэс юм.</p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">M</span><span>Монголын түүх</span></a>
+      <p>Эртний соёл, нүүдэл, ирээдүй · Зураг: Wikimedia Commons</p>
+      <a href="#main">Дээр буцах ↑</a>
+    </footer>
+
+    <dialog id="eraDialog" aria-labelledby="dialogTitle">
+      <button class="dialog-close" type="button" aria-label="Хаах">×</button>
+      <p class="eyebrow dark" id="dialogDate"></p>
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogText"></p>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
